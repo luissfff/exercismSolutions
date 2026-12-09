@@ -1,8 +1,8 @@
 # exercismSolutions
 
-My solutions to programming exercises from [Exercism](https://exercism.org/).
+My solutions to programming exercises from Exercism
 
-This repository documents my progress as I practice problem-solving, programming fundamentals, and different programming languages.
+This repository documents my progress as I practice problem-solving, programming fundamentals, and different programming languages
 
 ## Languages
 
@@ -10,7 +10,7 @@ This repository documents my progress as I practice problem-solving, programming
 
 ## Purpose
 
-- Improve problem-solving skills.
-- Strengthen programming fundamentals.
-- Explore different approaches to solving problems.
-- Track my progress as a developer.
+- Improve problem-solving skills
+- Strengthen programming fundamentals
+- Explore different approaches to solving problems
+- Track my progress as a developer
